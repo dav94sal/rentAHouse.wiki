@@ -34,6 +34,7 @@ This page displays a single spot in detail.
 
 * `GET /spots/:spotId`
 * `GET /spots/:spotId/reviews`
+* 'DELETE /reviews/:reviewId'
 
 ## `/spots/:spotId/new`
 
@@ -61,3 +62,5 @@ This page displays a logged in users spots with options to create, edit, and del
 * 'GET /spots/:spotId/bookings'
 * 'PUT /spots/:spotId'
 * 'DELETE /spots/:spotId'
+* 'DELETE /spot-images/:imageId'
+* 'DELETE /spot-reviews/:imageId'
