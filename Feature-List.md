@@ -1,7 +1,3 @@
-# MVP List
-
-Web Chord is a website for musicians to create a webpage and share tour and merchandise information.
-
 ## 1. New account creation, log in, log out, and guest/demo login
 
 * Users can sign up, log in, and log out.
