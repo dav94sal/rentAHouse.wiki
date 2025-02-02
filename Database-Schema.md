@@ -1,3 +1,3 @@
 # Database Schema Design
 
-![db-schema](./images/sql-intermediate.png)
+![db-schema](https://i.ibb.co/gMnZ71xp/Rent-A-House.png)
